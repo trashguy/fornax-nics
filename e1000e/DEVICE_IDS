@@ -1,0 +1,14 @@
+# Intel e1000e — PCI vendor:device pairs
+# Reference: Linux drivers/net/ethernet/intel/e1000e/hw.h
+8086 15B8  I219-V (Skylake)
+8086 15D7  I219-LM (Skylake)
+8086 15BE  I219-LM (Cannon Lake)
+8086 15D8  I219-V (Cannon Lake)
+8086 0D4E  I219-LM (Comet Lake)
+8086 0D4F  I219-V (Comet Lake)
+8086 1A1E  I219-LM (Tiger Lake)
+8086 1A1F  I219-V (Tiger Lake)
+8086 0DC5  I219-LM (Alder Lake)
+8086 0DC6  I219-V (Alder Lake)
+8086 550A  I219-LM (Raptor Lake)
+8086 550B  I219-V (Raptor Lake)

@@ -1,0 +1,9 @@
+# Intel igc — PCI vendor:device pairs (2.5GbE)
+# Reference: Linux drivers/net/ethernet/intel/igc/igc_hw.h
+8086 15F2  I225-LM
+8086 15F3  I225-V
+8086 3100  I225-IT
+8086 3101  I226-LM
+8086 3102  I226-V
+8086 3103  I226-IT
+8086 5502  I226-K

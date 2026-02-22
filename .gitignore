@@ -1,0 +1,18 @@
+zig-out/
+zig-cache/
+.zig-cache/
+*.o
+*.a
+*.so
+*.bin
+
+# Build artifacts
+fornax-disk.img
+
+# IDE
+.idea/
+.DS_Store
+
+# Tool state
+.serena/
+.claude/

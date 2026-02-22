@@ -1,0 +1,7 @@
+# Realtek r8169 — PCI vendor:device pairs
+# Reference: Linux drivers/net/ethernet/realtek/r8169_main.c
+10EC 8168  RTL8111/8168/8411 (GbE)
+10EC 8169  RTL8169 (GbE)
+10EC 8136  RTL8101/8102E (100M)
+10EC 8125  RTL8125 (2.5GbE)
+10EC 8162  RTL8125B (2.5GbE)

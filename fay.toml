@@ -1,0 +1,12 @@
+[package]
+name = "fornax-nics"
+version = "0.1.0"
+description = "Wired Ethernet NIC drivers for Fornax OS"
+license = "MIT"
+
+[dependencies]
+fornax = { path = "../Fornax" }
+
+[install]
+# Each driver installs as a separate server
+drivers = ["e1000e", "igc", "r8169"]
