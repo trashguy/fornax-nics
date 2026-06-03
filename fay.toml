@@ -9,4 +9,4 @@ fornax = { path = "../Fornax" }
 
 [install]
 # Each driver installs as a separate server
-drivers = ["e1000e", "igc", "r8169"]
+drivers = ["e1000e", "igc", "r8169", "dwmac"]
